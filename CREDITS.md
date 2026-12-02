@@ -15,7 +15,7 @@ and the HLASM-assembled validation corpus (`tests/`, including `tests/hlasm_batc
 
 Upstream files keep their copyright and license headers. Changes made here are also licensed
 under Apache-2.0 and exist as commits on top of the upstream history (branch `ghidra-rare` of
-the fork [aleph-void/ghidra-s390x](https://github.com/aleph-void/ghidra-s390x/tree/ghidra-rare)).
+the fork [aleph-void/AV-Ghidra-SLEIGH-IBM-s390x](https://github.com/aleph-void/AV-Ghidra-SLEIGH-IBM-s390x/tree/ghidra-rare)).
 
 ## Reference material
 

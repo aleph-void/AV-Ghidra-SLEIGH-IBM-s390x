@@ -24,13 +24,13 @@ Ghidra and get back disassembly and decompiled C:
   before rewriting or moving it off the mainframe.
 
 > **Ghidra-Rare fork.** This branch (`ghidra-rare`) is the upstream module after verification
-> and fixes by [Ghidra-Rare](https://github.com/aleph-void/ghidra-s390x/tree/ghidra-rare):
+> and fixes by [Ghidra-Rare](https://github.com/aleph-void/AV-Ghidra-SLEIGH-IBM-s390x/tree/ghidra-rare):
 > every entry of the GNU binutils z/Architecture opcode table (g5 to z17) decodes as objdump
 > does, and the instruction semantics are checked against qemu-s390x, reference models and
 > the Principles of Operation. See [GHIDRA-RARE.md](GHIDRA-RARE.md) for what was verified, the
 > results, the remaining gaps, and how to run the tests, and [CREDITS.md](CREDITS.md) for
 > provenance. Prebuilt extension zips for Ghidra 12.1.3, 12.1.4 and 12.2 are on the
-> [Releases page](https://github.com/aleph-void/ghidra-s390x/releases).
+> [Releases page](https://github.com/aleph-void/AV-Ghidra-SLEIGH-IBM-s390x/releases).
 
 ## Status
 
@@ -71,7 +71,7 @@ LOADERS.md           Loader design, formats, validation, limits
 ## Install
 
 Download the zip for your Ghidra version from the
-[Releases page](https://github.com/aleph-void/ghidra-s390x/releases) and install it with
+[Releases page](https://github.com/aleph-void/AV-Ghidra-SLEIGH-IBM-s390x/releases) and install it with
 **File > Install Extensions** (or unzip it into `$GHIDRA_INSTALL_DIR/Ghidra/Extensions`), then
 restart Ghidra. Linux s390x ELF files import with the stock ELF loader (the opinion picks
 `s390x:BE:64:default`), raw binaries with `-processor s390x:BE:64:default`, and classic load
